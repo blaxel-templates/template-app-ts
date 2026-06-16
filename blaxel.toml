@@ -1,0 +1,6 @@
+type = "application"
+name = "myapp"
+
+# region = "us-pdx-1"
+memory = 1024
+port = 3000
